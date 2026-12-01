@@ -19,13 +19,15 @@ data = pd.read_excel(
     usecols=[x_column, y_column],
 ).dropna(subset=[x_column, y_column])
 
-sns.histplot(
+sns.kdeplot(
     data=data,
     x=x_column,
     y=y_column,
-    bins=(60, 24),
+    fill=True,
+    levels=100,
+    thresh=0,
     cbar=True,
-    cbar_kws={"label": "Participants Density", "format": "%d"},
+    cbar_kws={"label": "Estimated participant density"},
     cmap="viridis",
 )
 plt.xlabel(x_column)

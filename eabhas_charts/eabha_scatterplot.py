@@ -18,7 +18,7 @@ data = pd.read_excel(
     usecols=[x_column, y_column],
 ).dropna(subset=[x_column, y_column])
 
-plt.scatter(data[x_column], data[y_column], alpha=1)
+plt.scatter(data[x_column], data[y_column], alpha=0.5, s=6)
 plt.xlabel(x_column)
 plt.ylabel(y_column)
 plt.title("Vigorous activity duration vs daily sitting time")
