@@ -4,8 +4,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 workbook = Path(
-    r"C:\Users\eabha\OneDrive\Documents\a.dataVisualisation\group project"
-    r"\PAQ_L_Visualisation_Ready.xlsx"
+    r"C:\Users\eabha\git\data_visualisation_group\Excel Files\PAQ_L_Visualisation_Ready.xlsx"
 )
 
 sheet = "Clean Data - gpt"
