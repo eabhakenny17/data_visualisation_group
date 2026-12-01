@@ -19,10 +19,28 @@ data = pd.read_excel(
     usecols=[x_column, y_column],
 ).dropna(subset=[x_column, y_column])
 
-plt.scatter(data[x_column], data[y_column], alpha=1)
+plt.scatter(data[x_column], data[y_column], s=20, alpha=0.6)
 plt.xlabel(x_column)
 plt.ylabel(y_column)
 plt.title("Yearly moderate activity vs sitting time")
+plt.tight_layout()
+plt.show()
+
+# Visualisation 2
+sheet = "Transformed Data - Sean"
+x_column = "Vigorous Hours per year"
+y_column = "Sedentary Hours per year"
+
+data = pd.read_excel(
+    workbook,
+    sheet_name=sheet,
+    usecols=[x_column, y_column],
+).dropna(subset=[x_column, y_column])
+
+plt.scatter(data[x_column], data[y_column], s=20, alpha=0.6)
+plt.xlabel(x_column)
+plt.ylabel(y_column)
+plt.title("Yearly vigorous activity vs sitting time")
 plt.tight_layout()
 plt.show()
 
